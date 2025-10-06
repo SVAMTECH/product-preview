@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2ebe3;
+}
+
+
+.con {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.main {
+    display: flex;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    max-width: 510px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.img img {
+    width:270px;
+    height:400px ;
+    object-fit: cover;
+ 
+}
+
+
+.text {
+    padding: 25px;
+    width: 50%;
+}
+
+.tag {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: gray;
+}
+
+h2 {
+  font-family: [Montserrat](https://fonts.google.com/specimen/Montserrat)
+   weight: 500, 700;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.dis {
+    color: #6c6c6c;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.price {
+    margin: 15px 0;
+}
+
+.new {
+    font-size: 25px;
+    color: #2a7d5f;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.old {
+    color: gray;
+    text-decoration: line-through;
+    font-size: 14px;
+}
+
+.btn {
+    background-color: #2a7d5f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn:hover {
+    background-color: #1d5d45;
+}
+
+
+@media (max-width: 600px) {
+    .main {
+        flex-direction: column;
+        max-width: 90%;
+    }
+
+    .img img {
+        width: 100%;
+        height: auto;
+    }
+
+    .text {
+        width: 100%;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+<body>
+ <div class="con">
+        <div class="main">
+            <div class="img">
+                <img src="images/image-product-desktop.jpg" alt="Perfume Bottle">
+            </div>
+            <div class="text">
+                <p class="tag">PERFUME</p>
+                <h2>Gabrielle Essence Eau De Parfum</h2>
+                <p class="dis">A floral, solar and voluptuous interpretation composed by Olivier Polge, Perfumer-Creator for the House of CHANEL.</p>
+                <div class="price">
+                    <span class="new">$149.99</span>
+                    <span class="old">$169.99</span>
+                </div>
+                <button class="btn" style="margin-top: 30px;">🛒 Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
